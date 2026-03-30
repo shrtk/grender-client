@@ -3,10 +3,6 @@
 `grender-client` is a Fabric client mod for Minecraft `1.21.11`.
 It sends your current position to `grender-server`, receives the latest positions of other mod users in the same room, and renders them through Xaero's Minimap / Xaero's World Map when those mods are installed.
 
-The repository is intended to be published at:
-
-- [github.com/shrtk/grender-client](https://github.com/shrtk/grender-client)
-
 ## License
 
 This project is licensed under the GNU General Public License v3.0 or later.

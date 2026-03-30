@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "net.shrtk.grender.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"xaero.minimap.PlayerTrackerMinimapElementRendererMixin",
+		"xaero.minimap.SupportModsMixin",
+		"xaero.worldmap.PlayerTrackerMapElementRendererMixin",
+		"xaero.worldmap.SupportModsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

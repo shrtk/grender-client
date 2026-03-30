@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "grender",
+	"version": "${version}",
+	"name": "Grender",
+	"description": "Fabric client mod that syncs live player positions through grender-server and renders them on Xaero's Minimap / World Map when available.",
+	"authors": [
+		"shrtk"
+	],
+	"contact": {
+		"sources": "https://github.com/shrtk/grender-client"
+	},
+	"license": "GPL-3.0",
+	"icon": "assets/grender/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"net.shrtk.grender.GrenderClient"
+		],
+		"modmenu": [
+			"net.shrtk.grender.config.GrenderModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"grender.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"xaerominimap": "*",
+		"xaeroworldmap": "*"
+	}
+}
